@@ -1,0 +1,10 @@
+{
+  "name": "SaaS-to-Vector Sync",
+  "description": "Open-source ETL pipeline syncing data from SaaS tools to vector databases for AI applications",
+  "targetUser": "AI/ML engineers building RAG apps needing synced CRM and support data",
+  "monetization": "Cloud-hosted managed service with usage-based billing plus enterprise support contracts",
+  "score": 68,
+  "builtBy": "War Machine — NeuraFinity 14-Agent System",
+  "builtAt": "2026-03-09T13:47:05.640Z",
+  "repository": "https://github.com/malikmuhammadsaadshafiq-dev/saastovector-sync"
+}
